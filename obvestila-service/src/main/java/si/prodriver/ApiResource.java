@@ -11,4 +11,5 @@ public class ApiResource implements ObvestilaApi{
     public Obvestilo uporabnikUporabnikIdObvestilaPost(UUID uporabnikId, ObvestiloInput obvestiloInput) {
         return null;
     }
+
 }
