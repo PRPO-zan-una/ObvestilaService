@@ -21,6 +21,8 @@ paths:
     post:
       tags: [Obvestila]
       summary: Ustvari obvestilo za uporabnika
+      operationId: ustvariObvestilo
+
       requestBody:
         required: true
         content:
